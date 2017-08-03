@@ -5,7 +5,7 @@
 * The citations for the CWRC ontology are at http://beta.cwrc.ca/islandora/object/cwrc%3Aontologysources
 * The citations for the Genre ontology are at http://beta.cwrc.ca/islandora/object/cwrc%3Agenreontologysources
 
-2. Add the citation to the description you want using the following markup: 
+2. Add the citation to the description you want using the following markup:  
     `<![CDATA[<a href="#CWRC_ISLANDORA_ID">(Author, Year)</a>]]>`
 
 where CWRC_ISLANDORA_ID is the ID of the work within the CWRC citations and (Author, Year) is the human readable citation of the work. The documentation generator will link your citation to the bibliography at the end of the ontology document.
