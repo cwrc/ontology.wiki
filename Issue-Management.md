@@ -9,10 +9,12 @@ Issue status should be updated regularly with current state of issue when applic
 * type:question _-Simple yes or no questions that need clarification_
 * type:task
 
+***
+
 * type:extraction
 * type:data _-Issues concerning turtle files / possible incorrect data in ontology_
 * type:documentation _-Concerning the html pages_
-
+***
 * type:duplicate
 * type:bug
 * type:feature
@@ -28,7 +30,7 @@ Issue status should be updated regularly with current state of issue when applic
 (These labels describe an issue's state in a defined workflow.)
 * status:in-progress
 * status:deferred
-
+***
 * status:needs review 
 _-Issues that are just reminders to review certain components, but doesn't warrant a necessary discussion_
 * status:needs discussion _-Needs to be discussed before it can acted upon_
