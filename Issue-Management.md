@@ -28,7 +28,7 @@ Issue status should be updated regularly with current state of issue when applic
 
 ## Issue Status
 (These labels describe an issue's state in a defined workflow.)
-* **status:in**-progress
+* **status:in-progress**
 * **status:deferred**
 ***
 * **status:needs review**
