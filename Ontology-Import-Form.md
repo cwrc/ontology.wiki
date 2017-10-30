@@ -23,3 +23,5 @@ List the Components that will be/are expected to be used.
 We are concerned with ontology age and specifically if it is kept up to date, old ontologies that have not been updated for sometime need a very strong reason for use since it becomes more likely for the source to disappear. 
 
 Secondly, we are concerned with the number of classes/instances we are importing if only a few are used and are only used in specific areas, it may be better to create our own specific version since importing only particular terms does not add significant value. 
+
+**The ontology must be approved by each Ontology Developer before Use.**
