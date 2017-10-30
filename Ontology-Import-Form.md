@@ -6,7 +6,7 @@ This form will be used disclose the import of an external ontology. It will prov
 
 Create an issue using the type:OntologyImport tag to disclose this issue is discussing an Ontology import. 
 
-## Ontology Name
+## Ontology Name / Links
 
 Provide the name of the ontology along with a link to its source as well any documentation if available. 
 
