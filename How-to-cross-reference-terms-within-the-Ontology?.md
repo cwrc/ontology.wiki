@@ -20,8 +20,8 @@ ex.
     les propriétés @@#hasGender@@ ou @@#hasGenderSelfReported@@. 
    </skos:definition>
 ```  
-## Where the english definition in html will render as:     
-    Gender Context is a significant subclass of context. It is associated with the Cultural Form subclass Gender, and sometimes other intersecting Cultural Forms. 
+## Where the English definition in html will render as:     
+Gender Context is a significant subclass of context. It is associated with the Cultural Form subclass Gender, and sometimes other intersecting Cultural Forms. 
     Annotations typed as Gender Context provide information about and discussions of a person's subjectivity with regards to their gender and gender identity. 
     Gender Context provides depth to more granular categorizations of a person indicated through 
     the properties [has gender](sparql.cwrc.ca/testing/cwrc.html#hasGender) or [has gender (self reported)](sparql.cwrc.ca/testing/cwrc.html#hasGenderSelfReported)
