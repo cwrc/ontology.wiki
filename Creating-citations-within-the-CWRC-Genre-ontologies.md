@@ -53,6 +53,14 @@ Where the english definition in html will render as:
     Annotations typed as Gender Context provide information about and discussions of a person's subjectivity with regards to their gender and gender identity. 
     Gender Context provides depth to more granular categorizations of a person indicated through 
     the properties [has gender](sparql.cwrc.ca/testing/cwrc.html#hasGender) or [has gender (self reported)](sparql.cwrc.ca/testing/cwrc.html#hasGenderSelfReported)
+
+And the French definition in html will render as:
+Genre En Contexte est une sous-classe de contexte importante. 
+    Elle est associées à la sous-classe de Forme Culturelle Gender, et parfois en croisement avec d’autres Formes Culturelles. 
+    Les annotations entrées en tant que Genre En Contexte fournissent des renseignements et des discussions sur  la subjectivité d’une personne en ce qui concerne son genre et son identité genrée. 
+    Genre Contexte explore plus en détails les catégorisations granulaires  d’une personne indiquées dans 
+    les propriétés [est de genre](sparql.cwrc.ca/testing/cwrc.html#hasGender) ou [est de genre (autodéclaré)](sparql.cwrc.ca/testing/cwrc.html#hasGenderSelfReported). 
+
 # When trying to add a link to a definition or comment
 Add the following markup: `@@URL@@` where URL is the url of the page desired, the title will be grabbed from the provided url and hyperlinked to  
 ``` xml
