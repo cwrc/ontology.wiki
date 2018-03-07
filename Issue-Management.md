@@ -11,12 +11,13 @@ Issue status should be updated regularly with current state of issue when applic
 
 ## Issue Type
 * **type:idea**
-* **type:question** _-Simple yes or no questions that need clarification_
+* **type:needs response** _-Simple yes or no questions that need clarification_
 * **type:task** _-Simple task that just needs to get done_
 ***
 * **type:extraction**
 * **type:data** _-Issues concerning turtle files / possible incorrect data in ontology_
 * **type:documentation** _-Concerning the html pages_
+* **type:definitions** _-Concerning definitions for terms of the ontology_
 ***
 * **type:duplicate**
 * **type:bug**
