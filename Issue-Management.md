@@ -33,4 +33,4 @@ _-Issues that are just reminders to review certain components, but doesn't warra
 ## Project
 * **project:Genre Ontology**
 * **project:CWRC Ontology** 
-* **project:Huvis**
+* **project:Huviz**
