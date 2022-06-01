@@ -21,8 +21,8 @@ Example:
 
 "Relates a concept to a concept with which there is an associative semantic relationship."
 * A pick-up truck is related to a car. (Why? Because it is a vehicle.)
-* A pick-up truck is related to a lawn mover. (Why? Because they both run on gaz and have four wheels).
-_Both definitions are correct, but the relationship is poorly defined.
+* A pick-up truck is related to a lawn mover. (Why? Because they both run on gas and have four wheels).
+- Both definitions are correct, but the relationship is poorly defined.
 
 ## skos:narrower
 "Relates a concept to a concept that is more specific in meaning."
@@ -37,8 +37,8 @@ _Both definitions are correct, but the relationship is poorly defined.
 ## skos:narrower 
 - subclassing without saying anything about the property. Looser than a subclass. Sloppy search mechanisms in taxonomy
 ## skos:narrowerTransitive
-- equivalent of subclassing without the property. Indicates that this instance is related to its parent, but not its parent’s parent.
+- the equivalent of subclassing without the property. Indicates that this instance is related to its parent, but not its parent’s parent.
 ## skos:broader 
-- opposite of narrower
+- the opposite of narrower
 ## skos:broaderTransitive 
-- opposite of narrower
+- the opposite of narrower transitive
